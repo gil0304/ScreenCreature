@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bodyGrad" x1="126" y1="122" x2="382" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8EFFE8"/>
+      <stop offset="0.58" stop-color="#55D9CB"/>
+      <stop offset="1" stop-color="#5E72FF"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="166" y1="170" x2="304" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD86B"/>
+      <stop offset="1" stop-color="#FF6BB3"/>
+    </linearGradient>
+  </defs>
+
+
+  <g id="Shadow">
+    <ellipse id="Shadow" cx="260" cy="404" rx="122" ry="31" fill="#221A46" opacity="0.28"/>
+  </g>
+</svg>

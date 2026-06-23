@@ -1,0 +1,889 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		CFC55ED52FE3FAF4008DB7EA /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFC55ED42FE3FAF4008DB7EA /* WidgetKit.framework */; };
+		CFC55ED72FE3FAF4008DB7EA /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFC55ED62FE3FAF4008DB7EA /* SwiftUI.framework */; };
+		CFC55EE22FE3FAF5008DB7EA /* ScreenCreatureWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CFC55ED22FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CFC55F542FE40715008DB7EA /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CFC55F412FE406F9008DB7EA /* DeviceActivity.framework */; };
+		CFC55F5C2FE40715008DB7EA /* NoizooMonitor.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = CFC55F532FE40715008DB7EA /* NoizooMonitor.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CFC560042FE41006008DB7EA /* NoizooReport.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = CFC55FF82FE41006008DB7EA /* NoizooReport.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CFC55EE02FE3FAF5008DB7EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CFC55EB82FE3F908008DB7EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CFC55ED12FE3FAF4008DB7EA;
+			remoteInfo = ScreenCreatureWidgetExtension;
+		};
+		CFC55F5A2FE40715008DB7EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CFC55EB82FE3F908008DB7EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CFC55F522FE40715008DB7EA;
+			remoteInfo = NoizooMonitor;
+		};
+		CFC560022FE41006008DB7EA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = CFC55EB82FE3F908008DB7EA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CFC55FF72FE41006008DB7EA;
+			remoteInfo = NoizooReport;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		CFC55EE72FE3FAF5008DB7EA /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CFC55EE22FE3FAF5008DB7EA /* ScreenCreatureWidgetExtension.appex in Embed Foundation Extensions */,
+				CFC55F5C2FE40715008DB7EA /* NoizooMonitor.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC560052FE41006008DB7EA /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				CFC560042FE41006008DB7EA /* NoizooReport.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		CFC55EC02FE3F908008DB7EA /* ScreenCreature.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenCreature.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFC55ED22FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenCreatureWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFC55ED42FE3FAF4008DB7EA /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		CFC55ED62FE3FAF4008DB7EA /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		CFC55EEB2FE3FDD2008DB7EA /* ScreenCreatureWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenCreatureWidgetExtension.entitlements; sourceTree = "<group>"; };
+		CFC55F412FE406F9008DB7EA /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		CFC55F532FE40715008DB7EA /* NoizooMonitor.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NoizooMonitor.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFC55FF82FE41006008DB7EA /* NoizooReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = NoizooReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		CFC55EE32FE3FAF5008DB7EA /* Exceptions for "ScreenCreatureWidget" folder in "ScreenCreatureWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CFC55ED12FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension */;
+		};
+		CFC55EE92FE3FBD8008DB7EA /* Exceptions for "ScreenCreature" folder in "ScreenCreatureWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Shared/CreatureAssetName.swift,
+				Shared/CreatureCommentProvider.swift,
+				Shared/CreatureMood.swift,
+				Shared/CreatureState.swift,
+				Shared/CreatureStore.swift,
+			);
+			target = CFC55ED12FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension */;
+		};
+		CFC55F5D2FE40715008DB7EA /* Exceptions for "NoizooMonitor" folder in "NoizooMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CFC55F522FE40715008DB7EA /* NoizooMonitor */;
+		};
+		CFC560082FE41006008DB7EA /* Exceptions for "NoizooReport" folder in "NoizooReport" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = CFC55FF72FE41006008DB7EA /* NoizooReport */;
+		};
+		D1000000000000000000DA01 /* Exceptions for "ScreenCreature" folder in "NoizooMonitor" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Shared/CreatureMood.swift,
+				Shared/CreatureState.swift,
+				Shared/CreatureStore.swift,
+				Shared/NightLevel.swift,
+				Shared/ScreenTimeEvents.swift,
+				Shared/UsageBucket.swift,
+				Shared/UsageMoodPolicy.swift,
+			);
+			target = CFC55F522FE40715008DB7EA /* NoizooMonitor */;
+		};
+		D2000000000000000000DA02 /* Exceptions for "ScreenCreature" folder in "NoizooReport" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				Shared/CreatureAssetName.swift,
+				Shared/CreatureCommentProvider.swift,
+				Shared/CreatureMood.swift,
+				Shared/CreatureState.swift,
+				Shared/CreatureStore.swift,
+				Shared/NightLevel.swift,
+				Shared/UsageMoodPolicy.swift,
+			);
+			target = CFC55FF72FE41006008DB7EA /* NoizooReport */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		CFC55EC22FE3F908008DB7EA /* ScreenCreature */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CFC55EE92FE3FBD8008DB7EA /* Exceptions for "ScreenCreature" folder in "ScreenCreatureWidgetExtension" target */,
+				D1000000000000000000DA01 /* Exceptions for "ScreenCreature" folder in "NoizooMonitor" target */,
+				D2000000000000000000DA02 /* Exceptions for "ScreenCreature" folder in "NoizooReport" target */,
+			);
+			path = ScreenCreature;
+			sourceTree = "<group>";
+		};
+		CFC55ED82FE3FAF4008DB7EA /* ScreenCreatureWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CFC55EE32FE3FAF5008DB7EA /* Exceptions for "ScreenCreatureWidget" folder in "ScreenCreatureWidgetExtension" target */,
+			);
+			path = ScreenCreatureWidget;
+			sourceTree = "<group>";
+		};
+		CFC55F552FE40715008DB7EA /* NoizooMonitor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CFC55F5D2FE40715008DB7EA /* Exceptions for "NoizooMonitor" folder in "NoizooMonitor" target */,
+			);
+			path = NoizooMonitor;
+			sourceTree = "<group>";
+		};
+		CFC55FF92FE41006008DB7EA /* NoizooReport */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				CFC560082FE41006008DB7EA /* Exceptions for "NoizooReport" folder in "NoizooReport" target */,
+			);
+			path = NoizooReport;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CFC55EBD2FE3F908008DB7EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55ECF2FE3FAF4008DB7EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFC55ED72FE3FAF4008DB7EA /* SwiftUI.framework in Frameworks */,
+				CFC55ED52FE3FAF4008DB7EA /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55F502FE40715008DB7EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CFC55F542FE40715008DB7EA /* DeviceActivity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55FF52FE41006008DB7EA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		CFC55EB72FE3F908008DB7EA = {
+			isa = PBXGroup;
+			children = (
+				CFC55EEB2FE3FDD2008DB7EA /* ScreenCreatureWidgetExtension.entitlements */,
+				CFC55EC22FE3F908008DB7EA /* ScreenCreature */,
+				CFC55ED82FE3FAF4008DB7EA /* ScreenCreatureWidget */,
+				CFC55F552FE40715008DB7EA /* NoizooMonitor */,
+				CFC55FF92FE41006008DB7EA /* NoizooReport */,
+				CFC55ED32FE3FAF4008DB7EA /* Frameworks */,
+				CFC55EC12FE3F908008DB7EA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		CFC55EC12FE3F908008DB7EA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				CFC55EC02FE3F908008DB7EA /* ScreenCreature.app */,
+				CFC55ED22FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension.appex */,
+				CFC55F532FE40715008DB7EA /* NoizooMonitor.appex */,
+				CFC55FF82FE41006008DB7EA /* NoizooReport.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CFC55ED32FE3FAF4008DB7EA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CFC55ED42FE3FAF4008DB7EA /* WidgetKit.framework */,
+				CFC55ED62FE3FAF4008DB7EA /* SwiftUI.framework */,
+				CFC55F412FE406F9008DB7EA /* DeviceActivity.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CFC55EBF2FE3F908008DB7EA /* ScreenCreature */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFC55ECB2FE3F909008DB7EA /* Build configuration list for PBXNativeTarget "ScreenCreature" */;
+			buildPhases = (
+				CFC55EBC2FE3F908008DB7EA /* Sources */,
+				CFC55EBD2FE3F908008DB7EA /* Frameworks */,
+				CFC55EBE2FE3F908008DB7EA /* Resources */,
+				CFC55EE72FE3FAF5008DB7EA /* Embed Foundation Extensions */,
+				CFC560052FE41006008DB7EA /* Embed ExtensionKit Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CFC55EE12FE3FAF5008DB7EA /* PBXTargetDependency */,
+				CFC55F5B2FE40715008DB7EA /* PBXTargetDependency */,
+				CFC560032FE41006008DB7EA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CFC55EC22FE3F908008DB7EA /* ScreenCreature */,
+			);
+			name = ScreenCreature;
+			packageProductDependencies = (
+			);
+			productName = ScreenCreature;
+			productReference = CFC55EC02FE3F908008DB7EA /* ScreenCreature.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CFC55ED12FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFC55EE42FE3FAF5008DB7EA /* Build configuration list for PBXNativeTarget "ScreenCreatureWidgetExtension" */;
+			buildPhases = (
+				CFC55ECE2FE3FAF4008DB7EA /* Sources */,
+				CFC55ECF2FE3FAF4008DB7EA /* Frameworks */,
+				CFC55ED02FE3FAF4008DB7EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CFC55ED82FE3FAF4008DB7EA /* ScreenCreatureWidget */,
+			);
+			name = ScreenCreatureWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ScreenCreatureWidgetExtension;
+			productReference = CFC55ED22FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CFC55F522FE40715008DB7EA /* NoizooMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFC55F5E2FE40715008DB7EA /* Build configuration list for PBXNativeTarget "NoizooMonitor" */;
+			buildPhases = (
+				CFC55F4F2FE40715008DB7EA /* Sources */,
+				CFC55F502FE40715008DB7EA /* Frameworks */,
+				CFC55F512FE40715008DB7EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CFC55F552FE40715008DB7EA /* NoizooMonitor */,
+			);
+			name = NoizooMonitor;
+			packageProductDependencies = (
+			);
+			productName = NoizooMonitor;
+			productReference = CFC55F532FE40715008DB7EA /* NoizooMonitor.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CFC55FF72FE41006008DB7EA /* NoizooReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CFC560092FE41006008DB7EA /* Build configuration list for PBXNativeTarget "NoizooReport" */;
+			buildPhases = (
+				CFC55FF42FE41006008DB7EA /* Sources */,
+				CFC55FF52FE41006008DB7EA /* Frameworks */,
+				CFC55FF62FE41006008DB7EA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				CFC55FF92FE41006008DB7EA /* NoizooReport */,
+			);
+			name = NoizooReport;
+			packageProductDependencies = (
+			);
+			productName = NoizooReport;
+			productReference = CFC55FF82FE41006008DB7EA /* NoizooReport.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CFC55EB82FE3F908008DB7EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					CFC55EBF2FE3F908008DB7EA = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					CFC55ED12FE3FAF4008DB7EA = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					CFC55F522FE40715008DB7EA = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					CFC55FF72FE41006008DB7EA = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				};
+			};
+			buildConfigurationList = CFC55EBB2FE3F908008DB7EA /* Build configuration list for PBXProject "ScreenCreature" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CFC55EB72FE3F908008DB7EA;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CFC55EC12FE3F908008DB7EA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CFC55EBF2FE3F908008DB7EA /* ScreenCreature */,
+				CFC55ED12FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension */,
+				CFC55F522FE40715008DB7EA /* NoizooMonitor */,
+				CFC55FF72FE41006008DB7EA /* NoizooReport */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CFC55EBE2FE3F908008DB7EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55ED02FE3FAF4008DB7EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55F512FE40715008DB7EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55FF62FE41006008DB7EA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CFC55EBC2FE3F908008DB7EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55ECE2FE3FAF4008DB7EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55F4F2FE40715008DB7EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFC55FF42FE41006008DB7EA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CFC55EE12FE3FAF5008DB7EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CFC55ED12FE3FAF4008DB7EA /* ScreenCreatureWidgetExtension */;
+			targetProxy = CFC55EE02FE3FAF5008DB7EA /* PBXContainerItemProxy */;
+		};
+		CFC55F5B2FE40715008DB7EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CFC55F522FE40715008DB7EA /* NoizooMonitor */;
+			targetProxy = CFC55F5A2FE40715008DB7EA /* PBXContainerItemProxy */;
+		};
+		CFC560032FE41006008DB7EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CFC55FF72FE41006008DB7EA /* NoizooReport */;
+			targetProxy = CFC560022FE41006008DB7EA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		CFC55EC92FE3F909008DB7EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		CFC55ECA2FE3F909008DB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		CFC55ECC2FE3F909008DB7EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ScreenCreature/ScreenCreature.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFC55ECD2FE3F909008DB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ScreenCreature/ScreenCreature.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CFC55EE52FE3FAF5008DB7EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ScreenCreatureWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenCreatureWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenCreatureWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.ScreenCreatureWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFC55EE62FE3FAF5008DB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ScreenCreatureWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ScreenCreatureWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenCreatureWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.ScreenCreatureWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CFC55F5F2FE40715008DB7EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoizooMonitor/NoizooMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoizooMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoizooMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.NoizooMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFC55F602FE40715008DB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoizooMonitor/NoizooMonitor.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoizooMonitor/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoizooMonitor;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.NoizooMonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CFC560062FE41006008DB7EA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoizooReport/NoizooReport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoizooReport/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoizooReport;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.NoizooReport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CFC560072FE41006008DB7EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoizooReport/NoizooReport.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = TJNUGC69RA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoizooReport/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoizooReport;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.Ochiai.gil.ScreenCreature.NoizooReport;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		CFC55EBB2FE3F908008DB7EA /* Build configuration list for PBXProject "ScreenCreature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFC55EC92FE3F909008DB7EA /* Debug */,
+				CFC55ECA2FE3F909008DB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFC55ECB2FE3F909008DB7EA /* Build configuration list for PBXNativeTarget "ScreenCreature" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFC55ECC2FE3F909008DB7EA /* Debug */,
+				CFC55ECD2FE3F909008DB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFC55EE42FE3FAF5008DB7EA /* Build configuration list for PBXNativeTarget "ScreenCreatureWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFC55EE52FE3FAF5008DB7EA /* Debug */,
+				CFC55EE62FE3FAF5008DB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFC55F5E2FE40715008DB7EA /* Build configuration list for PBXNativeTarget "NoizooMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFC55F5F2FE40715008DB7EA /* Debug */,
+				CFC55F602FE40715008DB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CFC560092FE41006008DB7EA /* Build configuration list for PBXNativeTarget "NoizooReport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CFC560062FE41006008DB7EA /* Debug */,
+				CFC560072FE41006008DB7EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = CFC55EB82FE3F908008DB7EA /* Project object */;
+}

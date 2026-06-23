@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Xcode — user-specific state & schemes (keep the .xcodeproj itself)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Xcode — build output
+build/
+DerivedData/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.app
+*.appex
+
+# Swift Package Manager (Package.resolved is intentionally NOT ignored)
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage (only if ever added)
+Pods/
+Carthage/Build/
+
+# Misc
+*.swp
+*~
+*.log

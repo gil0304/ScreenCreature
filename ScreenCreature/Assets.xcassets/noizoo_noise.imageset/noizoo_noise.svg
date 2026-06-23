@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bodyGrad" x1="126" y1="122" x2="382" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8EFFE8"/>
+      <stop offset="0.58" stop-color="#55D9CB"/>
+      <stop offset="1" stop-color="#5E72FF"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="166" y1="170" x2="304" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD86B"/>
+      <stop offset="1" stop-color="#FF6BB3"/>
+    </linearGradient>
+  </defs>
+
+
+  <g id="Noise_Particles">
+    <rect id="Noise_01" x="95" y="168" width="12" height="12" rx="2" fill="#FF6BB3"/>
+    <rect id="Noise_02" x="407" y="145" width="10" height="10" rx="2" fill="#FFE66D"/>
+    <circle id="Noise_03" cx="102" cy="319" r="6" fill="#72FFB8"/>
+    <rect id="Noise_04" x="394" y="297" width="13" height="13" rx="3" fill="#8EFFE8"/>
+    <path id="Noise_05" d="M130 113 L144 120 L132 129 Z" fill="#B66BFF"/>
+    <path id="Noise_06" d="M390 366 L405 374 L390 382 Z" fill="#FF6BB3"/>
+    <rect id="Noise_07" x="70" y="245" width="8" height="8" rx="2" fill="#FFE66D"/>
+    <circle id="Noise_08" cx="438" cy="246" r="5" fill="#72FFB8"/>
+  </g>
+</svg>

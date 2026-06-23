@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bodyGrad" x1="126" y1="122" x2="382" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8EFFE8"/>
+      <stop offset="0.58" stop-color="#55D9CB"/>
+      <stop offset="1" stop-color="#5E72FF"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="166" y1="170" x2="304" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD86B"/>
+      <stop offset="1" stop-color="#FF6BB3"/>
+    </linearGradient>
+  </defs>
+
+
+  <g id="Face">
+    <ellipse id="Eye_L" cx="218" cy="233" rx="32" ry="40" fill="#FFF9E7" stroke="#222450" stroke-width="7"/>
+    <ellipse id="Eye_R" cx="296" cy="225" rx="24" ry="31" fill="#FFF9E7" stroke="#222450" stroke-width="7"/>
+    <circle id="Pupil_L" cx="226" cy="238" r="12" fill="#18162E"/>
+    <circle id="Pupil_R" cx="289" cy="229" r="9" fill="#18162E"/>
+    <g id="Extra_Eyes" opacity="0">
+      <ellipse id="Extra_Eye_01" cx="186" cy="283" rx="14" ry="10" fill="#FFF9E7" stroke="#222450" stroke-width="5"/>
+      <ellipse id="Extra_Eye_02" cx="329" cy="284" rx="12" ry="9" fill="#FFF9E7" stroke="#222450" stroke-width="5"/>
+      <circle cx="186" cy="283" r="4" fill="#18162E"/>
+      <circle cx="329" cy="284" r="4" fill="#18162E"/>
+    </g>
+    <path id="Mouth" d="M230 294 C241 283 251 302 262 291 C273 281 281 296 291 286" fill="none" stroke="#18162E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

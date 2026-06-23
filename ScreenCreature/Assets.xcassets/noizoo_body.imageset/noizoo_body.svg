@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bodyGrad" x1="126" y1="122" x2="382" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8EFFE8"/>
+      <stop offset="0.58" stop-color="#55D9CB"/>
+      <stop offset="1" stop-color="#5E72FF"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="166" y1="170" x2="304" y2="318" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD86B"/>
+      <stop offset="1" stop-color="#FF6BB3"/>
+    </linearGradient>
+  </defs>
+
+
+  <g id="Back_Spikes">
+    <path id="Spike_01" d="M143 211 L103 191 L139 174 Z" fill="#4753D9" opacity="0.78"/>
+    <path id="Spike_02" d="M375 219 L421 198 L385 181 Z" fill="#B66BFF" opacity="0.7"/>
+    <path id="Spike_03" d="M350 319 L398 337 L359 357 Z" fill="#FF6BB3" opacity="0.48"/>
+  </g>
+  <g id="Body">
+    <path id="Body_Base" d="M252 116 C304 106 370 136 386 198 C407 271 373 350 314 380 C258 409 177 398 139 343 C101 287 108 207 150 159 C176 129 212 125 252 116 Z" fill="url(#bodyGrad)" stroke="#222450" stroke-width="8" stroke-linejoin="round"/>
+    <path id="Body_Inner_Blob" d="M181 205 C202 169 268 162 305 190 C342 218 346 279 314 313 C282 347 216 340 186 303 C160 270 160 240 181 205 Z" fill="url(#innerGrad)" opacity="0.7"/>
+    <g id="Body_Noise_Marks" fill="#222450" opacity="0.34">
+      <rect x="166" y="250" width="14" height="14" rx="3"/>
+      <rect x="338" y="238" width="11" height="11" rx="2"/>
+      <rect x="300" y="340" width="12" height="12" rx="2"/>
+      <circle cx="199" cy="341" r="5"/>
+      <path d="M354 284 L370 290 L358 302 Z"/>
+    </g>
+  </g>
+  <rect id="Interaction_Hit_Area" x="96" y="76" width="336" height="344" rx="120" fill="#FFFFFF" opacity="0.001"/>
+</svg>
